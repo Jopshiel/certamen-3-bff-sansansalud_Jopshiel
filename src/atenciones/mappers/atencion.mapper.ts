@@ -26,6 +26,9 @@ export class AtencionMapper {
    * ISAPRE: 30%
    * PARTICULAR: 100%
    */
+  
+  /* Un comentario xd gracias profesor, seba apresio mucho sus clases y perdon por no habre ido a casi ninguna presencial, pero tome devOps y FrondEnd y me gustaron ambas asignaturas */ 
+
   private calcularCopago(valorConsulta: number, prevision: string): number {
     const valor = Number(valorConsulta) || 0;
     const prev = (prevision || '').toUpperCase().trim();
